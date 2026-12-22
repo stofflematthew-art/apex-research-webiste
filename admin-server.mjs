@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {randomBytes, createHash, scryptSync, timingSafeEqual} from 'node:crypto';
-const root=path.dirname(fileURLToPath(import.meta.url)), admin=path.join(root,'admin');
+const root=path.dirname(fileURLToPath(import.meta.url)), admin=root;
 // Private internet-accessible staging service. Never exposes the storefront anonymously.
 const port=Number(process.env.PORT||10000),host='0.0.0.0';
 const configuredUrl=process.env.RENDER_EXTERNAL_URL;
@@ -19,7 +19,7 @@ function atomic(p,obj){const tmp=p+'.tmp';fs.writeFileSync(tmp,JSON.stringify(ob
 const statePath=path.join(dataDir,'content.json'), credentialPath=path.join(dataDir,'credentials.json');
 const source=fs.readFileSync(path.join(root,'index.html'),'utf8');
 const base=readJson(path.join(admin,'base.json'));
-const originalPrices=readJson(path.join(root,'api/prices.json'));
+const originalPrices=readJson(path.join(root,'prices.json'));
 let state=fs.existsSync(statePath)?readJson(statePath):{draft:structuredClone(base),published:structuredClone(base),revision:0,publishedAt:null,history:[]};
 let credential=fs.existsSync(credentialPath)?readJson(credentialPath):null;
 const sessions=new Map();let failures=[];
@@ -61,7 +61,7 @@ const server=http.createServer(async(req,res)=>{secured(res);try{
  const url=new URL(req.url,origin),p=url.pathname,m=req.method;
  if(m==='GET'&&p==='/healthz')return json(res,200,{ok:true});
  if(req.headers.host!==allowedHost)return json(res,403,{error:'Use the assigned HTTPS staging address.'});
- if(m==='GET'&&['/admin','/admin/','/admin/app.js','/admin/style.css','/admin/logo.png'].includes(p)){adminHeaders(res);const f=({'/admin':'index.html','/admin/':'index.html','/admin/app.js':'app.js','/admin/style.css':'style.css','/admin/logo.png':'logo.png'})[p];return send(res,200,({'index.html':'text/html; charset=utf-8','app.js':'text/javascript; charset=utf-8','style.css':'text/css; charset=utf-8','logo.png':'image/png'})[f],fs.readFileSync(path.join(admin,f)));}
+ if(m==='GET'&&['/admin','/admin/','/admin/app.js','/admin/style.css','/admin/logo.png'].includes(p)){adminHeaders(res);const f=({'/admin':'admin-dashboard.html','/admin/':'admin-dashboard.html','/admin/app.js':'app.js','/admin/style.css':'style.css','/admin/logo.png':'logo.png'})[p];return send(res,200,({'admin-dashboard.html':'text/html; charset=utf-8','app.js':'text/javascript; charset=utf-8','style.css':'text/css; charset=utf-8','logo.png':'image/png'})[f],fs.readFileSync(path.join(admin,f)));}
  if(m==='GET'&&p==='/'){if(!session(req)){res.writeHead(302,{Location:'/admin'});return res.end();}previewHeaders(res);return send(res,200,'text/html; charset=utf-8',render(state.published));}
  if(m==='POST'&&p==='/api/order-request')return json(res,503,{error:'Order requests are disabled in this private staging preview.'});
  if(p==='/admin/api/status'&&m==='GET'){const s=session(req);return json(res,200,{setup:false,authenticated:!!s,csrf:s?.csrf});}

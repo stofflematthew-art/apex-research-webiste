@@ -8,6 +8,6 @@
   },
   "scripts": {
     "start": "node admin-server.mjs",
-    "check": "node --check admin-server.mjs && node --check admin/app.js"
+    "check": "node --check admin-server.mjs && node --check app.js"
   }
 }

@@ -4,8 +4,8 @@ This is the next-stage version of the approved website and owner dashboard. **Do
 
 ## GitHub (private repository)
 1. Extract the entire ZIP.
-2. In the private GitHub repository, choose **Add file → Upload files** (or **uploading an existing file** when empty).
-3. Upload the contents of the extracted folder, including `admin/` and `api/`, not the ZIP itself. Ensure `index.html`, `admin-server.mjs` and `package.json` are at the repository root.
+2. In the private GitHub repository, choose **Add file → Upload files** (or **uploading an existing file** when empty). If you uploaded the previous package, this upload replaces files with the same names.
+3. Upload the contents of the extracted folder, not the ZIP itself. All files are in one folder, and all 10 files belong at the repository root. The storefront is `index.html`; the dashboard is `admin-dashboard.html`.
 4. Commit to the default branch. Never upload your local dashboard's `.apex-private` folder; do not upload a password or secret.
 5. In Render's GitHub app settings, restrict access to only this private repository.
 
