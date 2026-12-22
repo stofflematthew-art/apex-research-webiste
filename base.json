@@ -1,0 +1,2384 @@
+{
+  "catalog": [
+    {
+      "name": "5-amino-1MQ",
+      "variants": [
+        {
+          "strength": "Standard",
+          "prices": [
+            47,
+            243,
+            1209,
+            2067
+          ]
+        }
+      ],
+      "imageIndex": 1,
+      "desc": "Fat loss and metabolic improvement",
+      "evidence": "Preclinical; no established human benefit or safety."
+    },
+    {
+      "name": "Ac/Ac",
+      "variants": [
+        {
+          "strength": "3mL",
+          "prices": [
+            11,
+            56,
+            260,
+            455
+          ]
+        }
+      ],
+      "imageIndex": 2,
+      "desc": "Laboratory research compound; clinical applications and evidence vary.",
+      "evidence": "Evidence and safety depend on the exact compound and formulation."
+    },
+    {
+      "name": "AOD9604",
+      "variants": [
+        {
+          "strength": "5mg",
+          "prices": [
+            58,
+            299,
+            1404,
+            2457
+          ]
+        }
+      ],
+      "imageIndex": 3,
+      "desc": "Fat loss without growth-hormone effects",
+      "evidence": "Limited human trials; not an approved weight-loss treatment."
+    },
+    {
+      "name": "ARA-290",
+      "variants": [
+        {
+          "strength": "10mg",
+          "prices": [
+            36,
+            189,
+            884,
+            1547
+          ]
+        }
+      ],
+      "imageIndex": 4,
+      "desc": "Neuropathic pain and nerve repair",
+      "evidence": "Early human trials; clinical benefit remains uncertain."
+    },
+    {
+      "name": "BPC/TB 10/10mg",
+      "variants": [
+        {
+          "strength": "Standard",
+          "prices": [
+            94,
+            477,
+            2236,
+            3913
+          ]
+        }
+      ],
+      "imageIndex": 5,
+      "desc": "Recovery from tendon, muscle and other injuries",
+      "evidence": "Blend itself lacks robust controlled human trials; composition matters."
+    },
+    {
+      "name": "BPC157",
+      "variants": [
+        {
+          "strength": "5mg",
+          "prices": [
+            94,
+            299,
+            1404,
+            2457
+          ]
+        },
+        {
+          "strength": "10mg",
+          "prices": [
+            54,
+            299,
+            1404,
+            2457
+          ]
+        }
+      ],
+      "imageIndex": 6,
+      "desc": "Tendon, ligament and gut healing",
+      "evidence": "Human efficacy and long-term safety are not established."
+    },
+    {
+      "name": "Cagrilintide",
+      "variants": [
+        {
+          "strength": "10mg",
+          "prices": [
+            108,
+            553,
+            2600,
+            4550
+          ]
+        }
+      ],
+      "imageIndex": 8,
+      "desc": "Appetite control and weight loss",
+      "evidence": "Human clinical trial evidence; investigational status varies by jurisdiction."
+    },
+    {
+      "name": "CJC no DAC",
+      "variants": [
+        {
+          "strength": "5mg",
+          "prices": [
+            41,
+            211,
+            988,
+            1729
+          ]
+        },
+        {
+          "strength": "10mg",
+          "prices": [
+            74,
+            376,
+            1768,
+            3094
+          ]
+        }
+      ],
+      "imageIndex": 11,
+      "desc": "Growth-hormone release, recovery and body composition",
+      "evidence": "Sparse human evidence for claimed physique or recovery outcomes."
+    },
+    {
+      "name": "CJC w/ DAC",
+      "variants": [
+        {
+          "strength": "5mg",
+          "prices": [
+            77,
+            398,
+            1872,
+            3276
+          ]
+        }
+      ],
+      "imageIndex": 9,
+      "desc": "Growth-hormone release and body composition",
+      "evidence": "Small human pharmacology studies; no established bodybuilding benefit."
+    },
+    {
+      "name": "CJC-1295 w/o DAC 5mg + IPAM",
+      "variants": [
+        {
+          "strength": "5mg",
+          "prices": [
+            52,
+            265,
+            1248,
+            2184
+          ]
+        }
+      ],
+      "imageIndex": 10,
+      "desc": "Growth-hormone release and recovery",
+      "evidence": "Identity and evidence depend on the actual compound; limited clinical outcomes."
+    },
+    {
+      "name": "DSIP",
+      "variants": [
+        {
+          "strength": "5mg",
+          "prices": [
+            32,
+            167,
+            780,
+            1365
+          ]
+        }
+      ],
+      "imageIndex": 13,
+      "desc": "Sleep quality and stress relief",
+      "evidence": "Insufficient convincing modern human evidence."
+    },
+    {
+      "name": "Epithalon",
+      "variants": [
+        {
+          "strength": "10mg",
+          "prices": [
+            25,
+            133,
+            624,
+            1092
+          ]
+        },
+        {
+          "strength": "50mg",
+          "prices": [
+            77,
+            398,
+            1872,
+            3276
+          ]
+        }
+      ],
+      "imageIndex": 14,
+      "desc": "Healthy aging, longevity and sleep regulation",
+      "evidence": "No established human longevity benefit."
+    },
+    {
+      "name": "Frag 176-191",
+      "variants": [
+        {
+          "strength": "5mg",
+          "prices": [
+            47,
+            243,
+            1209,
+            2067
+          ]
+        }
+      ],
+      "imageIndex": 17,
+      "desc": "Fat loss",
+      "evidence": "Predominantly experimental evidence; no established clinical fat-loss effect."
+    },
+    {
+      "name": "FST/Follistatin 344 95%,",
+      "variants": [
+        {
+          "strength": "1mg",
+          "prices": [
+            162,
+            829,
+            3900,
+            6825
+          ]
+        }
+      ],
+      "imageIndex": 16,
+      "desc": "Muscle growth and limiting myostatin activity",
+      "evidence": "Purity claims do not establish clinical efficacy; no validated consumer muscle-building indication."
+    },
+    {
+      "name": "GHK-CU",
+      "variants": [
+        {
+          "strength": "50mg",
+          "prices": [
+            36,
+            189,
+            884,
+            1547
+          ]
+        },
+        {
+          "strength": "100mg",
+          "prices": [
+            61,
+            299,
+            1404,
+            2457
+          ]
+        }
+      ],
+      "imageIndex": 18,
+      "desc": "Skin appearance, wound repair and hair support",
+      "evidence": "Mostly laboratory and small cosmetic studies; results depend on formulation."
+    },
+    {
+      "name": "GHRP-2",
+      "variants": [
+        {
+          "strength": "5mg",
+          "prices": [
+            34,
+            167,
+            780,
+            1365
+          ]
+        },
+        {
+          "strength": "10mg",
+          "prices": [
+            43,
+            222,
+            1040,
+            1820
+          ]
+        }
+      ],
+      "imageIndex": 20,
+      "desc": "Growth-hormone stimulation and body composition",
+      "evidence": "Human endocrine studies exist; physique and anti-aging benefits unproven."
+    },
+    {
+      "name": "GHRP-6",
+      "variants": [
+        {
+          "strength": "5mg",
+          "prices": [
+            34,
+            167,
+            780,
+            1365
+          ]
+        },
+        {
+          "strength": "10mg",
+          "prices": [
+            43,
+            222,
+            1040,
+            1820
+          ]
+        }
+      ],
+      "imageIndex": 22,
+      "desc": "Growth-hormone stimulation and appetite",
+      "evidence": "Human hormone-response data; limited evidence for desired long-term outcomes."
+    },
+    {
+      "name": "Glow 10/10/50mg",
+      "variants": [
+        {
+          "strength": "Standard",
+          "prices": [
+            118,
+            595,
+            2808,
+            4914
+          ]
+        }
+      ],
+      "imageIndex": 24,
+      "desc": "Skin quality, tissue recovery and cosmetic appearance",
+      "evidence": "Cannot assess benefits or safety without a verified ingredient list."
+    },
+    {
+      "name": "Glutathione",
+      "variants": [
+        {
+          "strength": "1500mg",
+          "prices": [
+            47,
+            243,
+            1209,
+            2067
+          ]
+        }
+      ],
+      "imageIndex": 25,
+      "desc": "Antioxidant support and skin-brightening claims",
+      "evidence": "Clinical evidence varies by formulation and indication; cosmetic claims limited."
+    },
+    {
+      "name": "Hexarelin",
+      "variants": [
+        {
+          "strength": "5mg",
+          "prices": [
+            47,
+            243,
+            1209,
+            2067
+          ]
+        }
+      ],
+      "imageIndex": 26,
+      "desc": "Growth-hormone release and recovery",
+      "evidence": "Small human physiology studies; no established recovery or physique indication."
+    },
+    {
+      "name": "IGF-1 DES",
+      "variants": [
+        {
+          "strength": "1mg",
+          "prices": [
+            76,
+            387,
+            1820,
+            3185
+          ]
+        }
+      ],
+      "imageIndex": 79,
+      "desc": "Muscle growth and local tissue repair",
+      "evidence": "No established safe or effective human enhancement use."
+    },
+    {
+      "name": "IGF-1LR3",
+      "variants": [
+        {
+          "strength": "1mg",
+          "prices": [
+            105,
+            530,
+            2496,
+            4368
+          ]
+        }
+      ],
+      "imageIndex": 27,
+      "desc": "Muscle growth and tissue repair",
+      "evidence": "Mostly laboratory and animal evidence; systemic growth-factor risks are important."
+    },
+    {
+      "name": "Ipam",
+      "variants": [
+        {
+          "strength": "5mg",
+          "prices": [
+            32,
+            167,
+            780,
+            1365
+          ]
+        },
+        {
+          "strength": "10mg",
+          "prices": [
+            43,
+            289,
+            1326,
+            2457
+          ]
+        }
+      ],
+      "imageIndex": 28,
+      "desc": "Growth-hormone release and recovery",
+      "evidence": "Limited human studies; no established body-composition or anti-aging indication."
+    },
+    {
+      "name": "Kisspeptin",
+      "variants": [
+        {
+          "strength": "5mg",
+          "prices": [
+            40,
+            265,
+            1248,
+            2184
+          ]
+        },
+        {
+          "strength": "10mg",
+          "prices": [
+            70,
+            354,
+            1716,
+            3003
+          ]
+        }
+      ],
+      "imageIndex": 30,
+      "desc": "Fertility and reproductive-hormone support",
+      "evidence": "Human research exists for specific fertility settings; not general hormone enhancement."
+    },
+    {
+      "name": "Klotho (KLB)",
+      "variants": [
+        {
+          "strength": "10mg",
+          "prices": [
+            86,
+            442,
+            2080,
+            3640
+          ]
+        }
+      ],
+      "imageIndex": 77,
+      "desc": "Longevity and metabolic health",
+      "evidence": "Not a single well-defined peptide therapy; benefits cannot be inferred from the name."
+    },
+    {
+      "name": "Klow",
+      "variants": [
+        {
+          "strength": "80mg",
+          "prices": [
+            130,
+            663,
+            3120,
+            5460
+          ]
+        }
+      ],
+      "imageIndex": 31,
+      "desc": "Skin appearance and recovery",
+      "evidence": "No meaningful compound-specific evidence without verified composition."
+    },
+    {
+      "name": "KPV",
+      "variants": [
+        {
+          "strength": "10mg",
+          "prices": [
+            36,
+            189,
+            884,
+            1547
+          ]
+        }
+      ],
+      "imageIndex": 32,
+      "desc": "Gut inflammation and skin irritation",
+      "evidence": "Preclinical; no established human treatment benefit."
+    },
+    {
+      "name": "LL37",
+      "variants": [
+        {
+          "strength": "5mg",
+          "prices": [
+            47,
+            243,
+            1209,
+            2067
+          ]
+        }
+      ],
+      "imageIndex": 33,
+      "desc": "Antimicrobial defense and wound healing",
+      "evidence": "Early-stage research; effects can also be pro-inflammatory."
+    },
+    {
+      "name": "Melanotan-1",
+      "variants": [
+        {
+          "strength": "10mg",
+          "prices": [
+            31,
+            155,
+            728,
+            1365
+          ]
+        }
+      ],
+      "imageIndex": 34,
+      "desc": "Skin pigmentation and photosensitivity",
+      "evidence": "Evidence for approved afamelanotide formulation does not validate unregulated products."
+    },
+    {
+      "name": "Melanotan-2",
+      "variants": [
+        {
+          "strength": "10mg",
+          "prices": [
+            36,
+            189,
+            884,
+            1547
+          ]
+        }
+      ],
+      "imageIndex": 73,
+      "desc": "Tanning and sexual arousal",
+      "evidence": "Unapproved products have uncertain quality and safety; limited controlled evidence."
+    },
+    {
+      "name": "Methylene Blue",
+      "variants": [
+        {
+          "strength": "50mg",
+          "prices": [
+            25,
+            133,
+            624,
+            1092
+          ]
+        }
+      ],
+      "imageIndex": 74,
+      "desc": "Cognitive focus, energy and mitochondrial function",
+      "evidence": "Cognitive enhancement unproven; serious interactions and contraindications exist."
+    },
+    {
+      "name": "MOTS-C",
+      "variants": [
+        {
+          "strength": "10mg",
+          "prices": [
+            65,
+            338,
+            1560,
+            2730
+          ]
+        },
+        {
+          "strength": "40mg",
+          "prices": [
+            63,
+            420,
+            2028,
+            3458
+          ]
+        }
+      ],
+      "imageIndex": 35,
+      "desc": "Metabolic health, exercise performance and insulin sensitivity",
+      "evidence": "Primarily cell and animal studies; human efficacy unestablished."
+    },
+    {
+      "name": "MT-2",
+      "variants": [
+        {
+          "strength": "10mg",
+          "prices": [
+            34,
+            177,
+            832,
+            1456
+          ]
+        }
+      ],
+      "imageIndex": 37,
+      "desc": "Tanning and sexual arousal",
+      "evidence": "Same investigational compound as Melanotan-2; unapproved for these uses."
+    },
+    {
+      "name": "NAC",
+      "variants": [
+        {
+          "strength": "600mg",
+          "prices": [
+            22,
+            111,
+            520,
+            910
+          ]
+        }
+      ],
+      "imageIndex": 75,
+      "desc": "Antioxidant and respiratory support",
+      "evidence": "Approved medical uses exist; broad wellness benefits depend on condition."
+    },
+    {
+      "name": "NAD",
+      "variants": [
+        {
+          "strength": "500mg",
+          "prices": [
+            65,
+            338,
+            1560,
+            2730
+          ]
+        }
+      ],
+      "imageIndex": 38,
+      "desc": "Energy, aging and cellular repair",
+      "evidence": "Physiology is established; injected NAD+ wellness benefits lack strong clinical support."
+    },
+    {
+      "name": "Oxytocin",
+      "variants": [
+        {
+          "strength": "2mg",
+          "prices": [
+            25,
+            133,
+            624,
+            1092
+          ]
+        },
+        {
+          "strength": "5mg",
+          "prices": [
+            32,
+            167,
+            780,
+            1365
+          ]
+        }
+      ],
+      "imageIndex": 39,
+      "desc": "Social bonding, intimacy and anxiety",
+      "evidence": "Behavioral effects are inconsistent across trials; medical indications are specific."
+    },
+    {
+      "name": "PEG-MGF",
+      "variants": [
+        {
+          "strength": "2mg",
+          "prices": [
+            61,
+            309,
+            1560,
+            2730
+          ]
+        }
+      ],
+      "imageIndex": 78,
+      "desc": "Muscle repair and growth",
+      "evidence": "Very limited direct human research; product identity and effects uncertain."
+    },
+    {
+      "name": "Pinealon",
+      "variants": [
+        {
+          "strength": "10mg",
+          "prices": [
+            36,
+            189,
+            884,
+            1547
+          ]
+        }
+      ],
+      "imageIndex": 41,
+      "desc": "Memory, focus and neuroprotection",
+      "evidence": "Preclinical or limited published evidence; no proven cognitive benefit."
+    },
+    {
+      "name": "PT-141",
+      "variants": [
+        {
+          "strength": "10mg",
+          "prices": [
+            43,
+            243,
+            1209,
+            2067
+          ]
+        }
+      ],
+      "imageIndex": 42,
+      "desc": "Low sexual desire and arousal",
+      "evidence": "Clinical trials support that specific indication; not a universal libido treatment."
+    },
+    {
+      "name": "Reconstitution Water",
+      "variants": [
+        {
+          "strength": "10 mL vial",
+          "prices": [
+            15
+          ]
+        }
+      ],
+      "imageIndex": null,
+      "desc": "10 mL reconstitution water vial for laboratory research preparation and dilution of compatible research materials.",
+      "evidence": "Composition, sterility, preservative content, and suitability for a specific procedure must be verified against the product documentation. For laboratory research use only; not for human consumption."
+    },
+    {
+      "name": "Retatrutide",
+      "variants": [
+        {
+          "strength": "10mg",
+          "prices": [
+            54,
+            277,
+            1300,
+            2275
+          ]
+        },
+        {
+          "strength": "20mg",
+          "prices": [
+            97,
+            498,
+            2340,
+            4095
+          ]
+        },
+        {
+          "strength": "30mg",
+          "prices": [
+            140,
+            719,
+            3380,
+            5915
+          ]
+        }
+      ],
+      "imageIndex": 43,
+      "desc": "Weight loss, appetite reduction and metabolic improvement",
+      "evidence": "Human clinical trials show promising weight effects; long-term safety and regulatory status require checking."
+    },
+    {
+      "name": "Selank",
+      "variants": [
+        {
+          "strength": "5mg",
+          "prices": [
+            32,
+            167,
+            780,
+            1365
+          ]
+        },
+        {
+          "strength": "10mg",
+          "prices": [
+            47,
+            243,
+            1209,
+            2067
+          ]
+        }
+      ],
+      "imageIndex": 46,
+      "desc": "Anxiety reduction and stress resilience",
+      "evidence": "Evidence quality and independent replication are limited."
+    },
+    {
+      "name": "Semaglutide",
+      "variants": [
+        {
+          "strength": "5mg",
+          "prices": [
+            65,
+            338,
+            1560,
+            2730
+          ]
+        },
+        {
+          "strength": "10mg",
+          "prices": [
+            97,
+            498,
+            2340,
+            4095
+          ]
+        },
+        {
+          "strength": "20mg",
+          "prices": [
+            194,
+            995,
+            4680,
+            8190
+          ]
+        },
+        {
+          "strength": "30mg",
+          "prices": [
+            310,
+            1216,
+            5720,
+            10010
+          ]
+        }
+      ],
+      "imageIndex": 48,
+      "desc": "Weight management and type 2 diabetes",
+      "evidence": "Strong randomized human evidence for specific prescription uses."
+    },
+    {
+      "name": "Semax",
+      "variants": [
+        {
+          "strength": "10mg",
+          "prices": [
+            52,
+            265,
+            1248,
+            2184
+          ]
+        }
+      ],
+      "imageIndex": 52,
+      "desc": "Attention, memory and neurological recovery",
+      "evidence": "Evidence is geographically concentrated and not sufficient for broad claims."
+    },
+    {
+      "name": "Sermorelin",
+      "variants": [
+        {
+          "strength": "5mg",
+          "prices": [
+            43,
+            220,
+            1040,
+            1820
+          ]
+        },
+        {
+          "strength": "10mg",
+          "prices": [
+            76,
+            387,
+            1820,
+            3185
+          ]
+        }
+      ],
+      "imageIndex": 53,
+      "desc": "Growth-hormone deficiency evaluation and GH stimulation",
+      "evidence": "Human endocrine effects documented; anti-aging and physique claims not established."
+    },
+    {
+      "name": "Snap-8",
+      "variants": [
+        {
+          "strength": "10mg",
+          "prices": [
+            40,
+            265,
+            1248,
+            2184
+          ]
+        }
+      ],
+      "imageIndex": 55,
+      "desc": "Fine lines and expression wrinkles",
+      "evidence": "Mainly cosmetic formulation studies; clinical evidence limited."
+    },
+    {
+      "name": "SS-31",
+      "variants": [
+        {
+          "strength": "10mg",
+          "prices": [
+            47,
+            243,
+            1209,
+            2067
+          ]
+        },
+        {
+          "strength": "50mg",
+          "prices": [
+            160,
+            818,
+            3952,
+            6916
+          ]
+        }
+      ],
+      "imageIndex": 56,
+      "desc": "Mitochondrial function and fatigue-related disorders",
+      "evidence": "Human trials exist; outcomes and regulatory indications are condition-specific."
+    },
+    {
+      "name": "TA1",
+      "variants": [
+        {
+          "strength": "5mg",
+          "prices": [
+            61,
+            309,
+            1560,
+            2730
+          ]
+        },
+        {
+          "strength": "10mg",
+          "prices": [
+            88,
+            454,
+            2288,
+            4004
+          ]
+        }
+      ],
+      "imageIndex": 58,
+      "desc": "Immune function and infection-related research",
+      "evidence": "Clinical evidence varies substantially by indication and country."
+    },
+    {
+      "name": "Taurine",
+      "variants": [
+        {
+          "strength": "10g",
+          "prices": [
+            31,
+            155,
+            728,
+            1365
+          ]
+        }
+      ],
+      "imageIndex": 76,
+      "desc": "Exercise performance, hydration and metabolic health",
+      "evidence": "Human supplementation studies exist, but many promoted benefits remain uncertain."
+    },
+    {
+      "name": "TB500",
+      "variants": [
+        {
+          "strength": "5mg",
+          "prices": [
+            54,
+            277,
+            1300,
+            2275
+          ]
+        },
+        {
+          "strength": "10mg",
+          "prices": [
+            86,
+            442,
+            2080,
+            3640
+          ]
+        }
+      ],
+      "imageIndex": 60,
+      "desc": "Soft-tissue recovery and wound healing",
+      "evidence": "Mostly preclinical for injury-recovery claims; product identity matters."
+    },
+    {
+      "name": "Tesamorelin",
+      "variants": [
+        {
+          "strength": "5mg",
+          "prices": [
+            56,
+            287,
+            1352,
+            2366
+          ]
+        },
+        {
+          "strength": "10mg",
+          "prices": [
+            95,
+            486,
+            2288,
+            4004
+          ]
+        }
+      ],
+      "imageIndex": 62,
+      "desc": "Reducing excess visceral abdominal fat in HIV lipodystrophy",
+      "evidence": "Approved indication exists for a specific prescription formulation; not general weight loss."
+    },
+    {
+      "name": "Tesamorelin 10mg + Ipam",
+      "variants": [
+        {
+          "strength": "10mg",
+          "prices": [
+            153,
+            595,
+            2808,
+            4914
+          ]
+        }
+      ],
+      "imageIndex": 65,
+      "desc": "Reducing excess visceral abdominal fat in HIV lipodystrophy",
+      "evidence": "Approved indication exists for a specific prescription formulation; not general weight loss."
+    },
+    {
+      "name": "Tesamorelin 6mg + Ipam 3mg + CJC",
+      "variants": [
+        {
+          "strength": "3mg",
+          "prices": [
+            112,
+            575,
+            2704,
+            4732
+          ]
+        }
+      ],
+      "imageIndex": 64,
+      "desc": "Reducing excess visceral abdominal fat in HIV lipodystrophy",
+      "evidence": "Approved indication exists for a specific prescription formulation; not general weight loss."
+    },
+    {
+      "name": "Thymalin",
+      "variants": [
+        {
+          "strength": "10mg",
+          "prices": [
+            31,
+            155,
+            728,
+            1365
+          ]
+        }
+      ],
+      "imageIndex": 70,
+      "desc": "Immune and aging-related support",
+      "evidence": "Composition and study quality vary; no established broad anti-aging effect."
+    },
+    {
+      "name": "Tirzepatide",
+      "variants": [
+        {
+          "strength": "10mg",
+          "prices": [
+            108,
+            553,
+            2600,
+            4550
+          ]
+        },
+        {
+          "strength": "20mg",
+          "prices": [
+            216,
+            1105,
+            5200,
+            9100
+          ]
+        },
+        {
+          "strength": "30mg",
+          "prices": [
+            324,
+            1658,
+            7800,
+            13650
+          ]
+        },
+        {
+          "strength": "60mg",
+          "prices": [
+            389,
+            2067,
+            9360,
+            16380
+          ]
+        }
+      ],
+      "imageIndex": 66,
+      "desc": "Weight management and type 2 diabetes",
+      "evidence": "Strong randomized human evidence for approved prescription formulations."
+    },
+    {
+      "name": "VIP10",
+      "variants": [
+        {
+          "strength": "10mg",
+          "prices": [
+            58,
+            321,
+            1612,
+            2821
+          ]
+        }
+      ],
+      "imageIndex": 71,
+      "desc": "Inflammation, immune balance and gut health",
+      "evidence": "Cannot make reliable benefit claims without the precise sequence and identity."
+    }
+  ],
+  "entries": [
+    {
+      "name": "5-amino-1MQ",
+      "summary": [
+        "Fat loss and metabolic improvement",
+        "Experimental NNMT inhibition has been studied for effects on energy metabolism and adiposity.",
+        "Preclinical; no established human benefit or safety.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "AOD9604",
+      "summary": [
+        "Fat loss without growth-hormone effects",
+        "A growth-hormone fragment investigated for fat metabolism; clinical weight-loss evidence has not established meaningful efficacy.",
+        "Limited human trials; not an approved weight-loss treatment.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "ARA-290",
+      "summary": [
+        "Neuropathic pain and nerve repair",
+        "Cibinetide is investigated for tissue-protective signaling and small-fiber neuropathy symptoms.",
+        "Early human trials; clinical benefit remains uncertain.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "BPC/TB 10/10mg",
+      "summary": [
+        "Recovery from tendon, muscle and other injuries",
+        "A marketed blend of BPC-157 and TB-500-related material; claims extrapolate from separate preclinical experiments.",
+        "Blend itself lacks robust controlled human trials; composition matters.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "BPC157",
+      "summary": [
+        "Tendon, ligament and gut healing",
+        "Preclinical studies explore tissue repair, inflammation and gastrointestinal injury models.",
+        "Human efficacy and long-term safety are not established.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "Cagrilintide",
+      "summary": [
+        "Appetite control and weight loss",
+        "Long-acting amylin analogue studied for satiety and body-weight reduction, including combination trials.",
+        "Human clinical trial evidence; investigational status varies by jurisdiction.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "CJC no DAC",
+      "summary": [
+        "Growth-hormone release, recovery and body composition",
+        "A short-acting GHRH analogue marketed to stimulate growth-hormone signaling.",
+        "Sparse human evidence for claimed physique or recovery outcomes.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "CJC w/ DAC",
+      "summary": [
+        "Growth-hormone release and body composition",
+        "Longer-acting CJC-1295 analogue designed to prolong growth-hormone and IGF-1 signaling.",
+        "Small human pharmacology studies; no established bodybuilding benefit.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "CJC-1295 w/o DAC",
+      "summary": [
+        "Growth-hormone release and recovery",
+        "Often used as a name for modified GRF(1–29), which is distinct from DAC-linked CJC-1295.",
+        "Identity and evidence depend on the actual compound; limited clinical outcomes.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "DSIP",
+      "summary": [
+        "Sleep quality and stress relief",
+        "Delta sleep-inducing peptide has been explored in older experimental sleep research.",
+        "Insufficient convincing modern human evidence.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "Epithalon",
+      "summary": [
+        "Healthy aging, longevity and sleep regulation",
+        "Synthetic peptide investigated in limited aging and cellular studies, including telomerase-related hypotheses.",
+        "No established human longevity benefit.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "Frag 176-191",
+      "summary": [
+        "Fat loss",
+        "Growth-hormone fragment promoted for lipolysis and reduced body fat.",
+        "Predominantly experimental evidence; no established clinical fat-loss effect.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "FST/Follistatin 344 95%,",
+      "summary": [
+        "Muscle growth and limiting myostatin activity",
+        "Follistatin binds activin-family signaling proteins; muscle-growth claims often extrapolate from gene or animal research.",
+        "Purity claims do not establish clinical efficacy; no validated consumer muscle-building indication.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "GHK-CU",
+      "summary": [
+        "Skin appearance, wound repair and hair support",
+        "Copper-binding peptide studied for extracellular matrix, tissue remodeling and skin-related biology.",
+        "Mostly laboratory and small cosmetic studies; results depend on formulation.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "GHRP-2",
+      "summary": [
+        "Growth-hormone stimulation and body composition",
+        "Ghrelin-receptor agonist that can stimulate growth-hormone release.",
+        "Human endocrine studies exist; physique and anti-aging benefits unproven.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "GHRP-6",
+      "summary": [
+        "Growth-hormone stimulation and appetite",
+        "Ghrelin-receptor agonist associated with growth-hormone signaling and increased hunger.",
+        "Human hormone-response data; limited evidence for desired long-term outcomes.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "Glow 10/10/50mg",
+      "summary": [
+        "Skin quality, tissue recovery and cosmetic appearance",
+        "A commercial blend name rather than one defined peptide; claims depend on its exact ingredients.",
+        "Cannot assess benefits or safety without a verified ingredient list.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "Glutathione",
+      "summary": [
+        "Antioxidant support and skin-brightening claims",
+        "Naturally occurring antioxidant involved in redox regulation; supplemental or injectable claims differ from its normal biological role.",
+        "Clinical evidence varies by formulation and indication; cosmetic claims limited.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "Hexarelin",
+      "summary": [
+        "Growth-hormone release and recovery",
+        "Synthetic growth-hormone secretagogue acting through ghrelin-related receptors.",
+        "Small human physiology studies; no established recovery or physique indication.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "IGF-1 DES",
+      "summary": [
+        "Muscle growth and local tissue repair",
+        "Short IGF-1 variant studied for growth signaling; commercial muscle-building claims exceed the evidence.",
+        "No established safe or effective human enhancement use.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "IGF-1LR3",
+      "summary": [
+        "Muscle growth and tissue repair",
+        "Modified IGF-1 analogue designed for altered binding and signaling characteristics.",
+        "Mostly laboratory and animal evidence; systemic growth-factor risks are important.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "Ipam",
+      "summary": [
+        "Growth-hormone release and recovery",
+        "Ipamorelin is a growth-hormone secretagogue acting at the ghrelin receptor.",
+        "Limited human studies; no established body-composition or anti-aging indication.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "Kisspeptin",
+      "summary": [
+        "Fertility and reproductive-hormone support",
+        "Kisspeptin signaling stimulates the reproductive axis; studied for ovulation triggering and hormone regulation.",
+        "Human research exists for specific fertility settings; not general hormone enhancement.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "Klotho (KLB)",
+      "summary": [
+        "Longevity and metabolic health",
+        "Klotho-family proteins are investigated in aging and metabolic signaling; KLB usually refers to beta-Klotho, a co-receptor.",
+        "Not a single well-defined peptide therapy; benefits cannot be inferred from the name.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "Klow",
+      "summary": [
+        "Skin appearance and recovery",
+        "Commercial blend name; reported purposes depend on which peptides and amounts are actually included.",
+        "No meaningful compound-specific evidence without verified composition.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "KPV",
+      "summary": [
+        "Gut inflammation and skin irritation",
+        "Alpha-MSH-derived tripeptide investigated for anti-inflammatory effects in cell and animal models.",
+        "Preclinical; no established human treatment benefit.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "LL37",
+      "summary": [
+        "Antimicrobial defense and wound healing",
+        "Human antimicrobial peptide studied in innate immunity, infection models and tissue repair.",
+        "Early-stage research; effects can also be pro-inflammatory.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "Melanotan-1",
+      "summary": [
+        "Skin pigmentation and photosensitivity",
+        "Afamelanotide-related melanocortin activity increases pigmentation; a regulated prescription implant has a specific photoprotection indication.",
+        "Evidence for approved afamelanotide formulation does not validate unregulated products.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "Melanotan-2",
+      "summary": [
+        "Tanning and sexual arousal",
+        "Melanocortin-receptor agonist associated with pigmentation and sexual-response effects.",
+        "Unapproved products have uncertain quality and safety; limited controlled evidence.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "Methylene Blue",
+      "summary": [
+        "Cognitive focus, energy and mitochondrial function",
+        "Dye and medicine with redox activity; studied in select neurological contexts and used medically for methemoglobinemia.",
+        "Cognitive enhancement unproven; serious interactions and contraindications exist.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "MK-777 (Acetamoren)",
+      "summary": [
+        "Chemical identity and evidence limitations",
+        "Acetamoren is a name associated with N-acetyl ibutamorelin in chemical-reference records. MK-777 is a supplier designation; the name alone does not establish chemical identity. Ghrelin-receptor activity has been claimed but is not established by compound-specific published pharmacology.",
+        "No compound-specific peer-reviewed efficacy or safety studies were identified in the sources reviewed. Findings for ibutamoren (MK-677) cannot be transferred to MK-777. Chemical reference: PubChem CID 57595228; CAS 950841-87-9.",
+        "Human safety, efficacy, potency and pharmacokinetics remain unverified. Educational reference only; not a recommendation for human use."
+      ]
+    },
+    {
+      "name": "MOTS-C",
+      "summary": [
+        "Metabolic health, exercise performance and insulin sensitivity",
+        "Mitochondrial-derived peptide studied in energy metabolism and stress-response pathways.",
+        "Primarily cell and animal studies; human efficacy unestablished.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "MT-2",
+      "summary": [
+        "Tanning and sexual arousal",
+        "Common abbreviation for melanotan II, a melanocortin agonist.",
+        "Same investigational compound as Melanotan-2; unapproved for these uses.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "NAC",
+      "summary": [
+        "Antioxidant and respiratory support",
+        "N-acetylcysteine replenishes glutathione precursors and has established uses for acetaminophen poisoning and as a mucolytic.",
+        "Approved medical uses exist; broad wellness benefits depend on condition.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "NAD",
+      "summary": [
+        "Energy, aging and cellular repair",
+        "NAD+ is a central metabolic coenzyme; interest focuses on cellular energy and aging pathways.",
+        "Physiology is established; injected NAD+ wellness benefits lack strong clinical support.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "Oxytocin",
+      "summary": [
+        "Social bonding, intimacy and anxiety",
+        "Neuropeptide hormone studied in social behavior and used medically in obstetrics.",
+        "Behavioral effects are inconsistent across trials; medical indications are specific.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "PEG-MGF",
+      "summary": [
+        "Muscle repair and growth",
+        "PEGylated mechano-growth-factor-related material marketed for local muscle signaling.",
+        "Very limited direct human research; product identity and effects uncertain.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "Pinealon",
+      "summary": [
+        "Memory, focus and neuroprotection",
+        "Short peptide explored in limited experimental neurological and oxidative-stress models.",
+        "Preclinical or limited published evidence; no proven cognitive benefit.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "PT-141",
+      "summary": [
+        "Low sexual desire and arousal",
+        "Bremelanotide activates melanocortin receptors; an FDA-approved formulation treats acquired generalized HSDD in certain premenopausal women.",
+        "Clinical trials support that specific indication; not a universal libido treatment.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "Retatrutide",
+      "summary": [
+        "Weight loss, appetite reduction and metabolic improvement",
+        "Investigational triple GIP/GLP-1/glucagon receptor agonist studied for obesity and metabolic outcomes.",
+        "Human clinical trials show promising weight effects; long-term safety and regulatory status require checking.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "Selank",
+      "summary": [
+        "Anxiety reduction and stress resilience",
+        "Synthetic peptide investigated for anxiety-related effects in limited clinical and experimental literature.",
+        "Evidence quality and independent replication are limited.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "Semaglutide",
+      "summary": [
+        "Weight management and type 2 diabetes",
+        "GLP-1 receptor agonist that improves glucose regulation and satiety; approved formulations have studied cardiometabolic indications.",
+        "Strong randomized human evidence for specific prescription uses.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "Semax",
+      "summary": [
+        "Attention, memory and neurological recovery",
+        "ACTH-derived peptide studied in limited neurological and cognitive research.",
+        "Evidence is geographically concentrated and not sufficient for broad claims.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "Sermorelin",
+      "summary": [
+        "Growth-hormone deficiency evaluation and GH stimulation",
+        "GHRH analogue that stimulates pituitary growth-hormone release.",
+        "Human endocrine effects documented; anti-aging and physique claims not established.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "Snap-8",
+      "summary": [
+        "Fine lines and expression wrinkles",
+        "Cosmetic octapeptide marketed to reduce appearance of expression lines through proposed signaling effects.",
+        "Mainly cosmetic formulation studies; clinical evidence limited.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "SS-31",
+      "summary": [
+        "Mitochondrial function and fatigue-related disorders",
+        "Elamipretide is a mitochondria-targeting peptide studied for mitochondrial disease and cardiac/energy conditions.",
+        "Human trials exist; outcomes and regulatory indications are condition-specific.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "TA1",
+      "summary": [
+        "Immune function and infection-related research",
+        "Thymosin alpha-1 modulates immune signaling and has been studied as an adjunct in several diseases.",
+        "Clinical evidence varies substantially by indication and country.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "Taurine 10g",
+      "summary": [
+        "Exercise performance, hydration and metabolic health",
+        "Taurine is an amino sulfonic acid involved in osmoregulation and cellular signaling, not a peptide.",
+        "Human supplementation studies exist, but many promoted benefits remain uncertain.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "TB500",
+      "summary": [
+        "Soft-tissue recovery and wound healing",
+        "Name used for thymosin beta-4-related material; research on full-length thymosin beta-4 cannot automatically be applied to all TB-500 products.",
+        "Mostly preclinical for injury-recovery claims; product identity matters.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "Tesamorelin",
+      "summary": [
+        "Reducing excess visceral abdominal fat in HIV lipodystrophy",
+        "GHRH analogue stimulates growth-hormone secretion; studied in controlled trials for HIV-associated excess abdominal fat.",
+        "Approved indication exists for a specific prescription formulation; not general weight loss.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "Thymalin",
+      "summary": [
+        "Immune and aging-related support",
+        "Thymus-derived peptide mixture investigated in limited immune and aging research.",
+        "Composition and study quality vary; no established broad anti-aging effect.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "Tirzepatide",
+      "summary": [
+        "Weight management and type 2 diabetes",
+        "Dual GIP/GLP-1 receptor agonist that improves glucose regulation and appetite control.",
+        "Strong randomized human evidence for approved prescription formulations.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    },
+    {
+      "name": "VIP10",
+      "summary": [
+        "Inflammation, immune balance and gut health",
+        "Name is ambiguous; may refer to vasoactive intestinal peptide material, but VIP10 is not enough to identify a specific compound.",
+        "Cannot make reliable benefit claims without the precise sequence and identity.",
+        "Information is educational, not a recommendation for human use. Evidence for an approved medicine does not establish the quality or safety of research products."
+      ]
+    }
+  ],
+  "sarmsDrafts": [
+    {
+      "name": "MK-777",
+      "category": "Single SARMs",
+      "format": "Liquid · 30mL",
+      "strength": "25mg",
+      "components": [],
+      "reference_price": 70,
+      "price_note": "",
+      "status": "Draft — details to be edited"
+    },
+    {
+      "name": "RAD-140",
+      "category": "Single SARMs",
+      "format": "Liquid · 30mL",
+      "strength": "20mg",
+      "components": [],
+      "reference_price": 70,
+      "price_note": "",
+      "status": "Draft — details to be edited"
+    },
+    {
+      "name": "RAD-150",
+      "category": "Single SARMs",
+      "format": "Liquid · 30mL",
+      "strength": "16mg",
+      "components": [],
+      "reference_price": 70,
+      "price_note": "",
+      "status": "Draft — details to be edited"
+    },
+    {
+      "name": "GW-501516",
+      "category": "Single SARMs",
+      "format": "Liquid · 30mL",
+      "strength": "30mg",
+      "components": [],
+      "reference_price": 70,
+      "price_note": "",
+      "status": "Draft — details to be edited"
+    },
+    {
+      "name": "SR-9011",
+      "category": "Single SARMs",
+      "format": "Liquid · 30mL",
+      "strength": "20mg",
+      "components": [],
+      "reference_price": 70,
+      "price_note": "",
+      "status": "Draft — details to be edited"
+    },
+    {
+      "name": "MK-2866",
+      "category": "Single SARMs",
+      "format": "Liquid · 30mL",
+      "strength": "25mg",
+      "components": [],
+      "reference_price": 70,
+      "price_note": "",
+      "status": "Draft — details to be edited"
+    },
+    {
+      "name": "SR-9009",
+      "category": "Single SARMs",
+      "format": "Liquid · 30mL",
+      "strength": "20mg",
+      "components": [],
+      "reference_price": 70,
+      "price_note": "",
+      "status": "Draft — details to be edited"
+    },
+    {
+      "name": "AC-262536",
+      "category": "Single SARMs",
+      "format": "Liquid · 30mL",
+      "strength": "20mg",
+      "components": [],
+      "reference_price": 70,
+      "price_note": "",
+      "status": "Draft — details to be edited"
+    },
+    {
+      "name": "S23",
+      "category": "Single SARMs",
+      "format": "Liquid · 30mL",
+      "strength": "50mg",
+      "components": [],
+      "reference_price": 70,
+      "price_note": "",
+      "status": "Draft — details to be edited"
+    },
+    {
+      "name": "S-4",
+      "category": "Single SARMs",
+      "format": "Liquid · 30mL",
+      "strength": "50mg",
+      "components": [],
+      "reference_price": 70,
+      "price_note": "",
+      "status": "Draft — details to be edited"
+    },
+    {
+      "name": "LGD-4033",
+      "category": "Single SARMs",
+      "format": "Liquid · 30mL",
+      "strength": "15mg",
+      "components": [],
+      "reference_price": 70,
+      "price_note": "",
+      "status": "Draft — details to be edited"
+    },
+    {
+      "name": "LGD-3303",
+      "category": "Single SARMs",
+      "format": "Liquid · 30mL",
+      "strength": "20mg",
+      "components": [],
+      "reference_price": 70,
+      "price_note": "",
+      "status": "Draft — details to be edited"
+    },
+    {
+      "name": "YK-11",
+      "category": "Single SARMs",
+      "format": "Liquid · 30mL",
+      "strength": "12mg",
+      "components": [],
+      "reference_price": 70,
+      "price_note": "",
+      "status": "Draft — details to be edited"
+    },
+    {
+      "name": "RAD-140 / YK-11",
+      "category": "SARMs Stacks",
+      "format": "Liquid · 30mL",
+      "strength": "mg per mL",
+      "components": [
+        "RAD-140 16mg",
+        "YK-11 8mg"
+      ],
+      "reference_price": 100,
+      "price_note": "",
+      "status": "Draft — details to be edited"
+    },
+    {
+      "name": "GW-501516 / MK-2866",
+      "category": "SARMs Stacks",
+      "format": "Liquid · 30mL",
+      "strength": "mg per mL",
+      "components": [
+        "GW-501516 30mg",
+        "MK-2866 25mg"
+      ],
+      "reference_price": 100,
+      "price_note": "",
+      "status": "Draft — details to be edited"
+    },
+    {
+      "name": "POWER",
+      "category": "SARMs Stacks",
+      "format": "Liquid · 30mL",
+      "strength": "mg per mL",
+      "components": [
+        "LGD-4033 15mg",
+        "MK-677 25mg",
+        "RAD-140 20mg"
+      ],
+      "reference_price": 120,
+      "price_note": "",
+      "status": "Draft — details to be edited"
+    },
+    {
+      "name": "MASS",
+      "category": "SARMs Stacks",
+      "format": "Liquid · 30mL",
+      "strength": "mg per mL",
+      "components": [
+        "LGD-4033 15mg",
+        "MK-677 25mg",
+        "YK-11 12mg"
+      ],
+      "reference_price": 120,
+      "price_note": "",
+      "status": "Draft — details to be edited"
+    },
+    {
+      "name": "LEAN",
+      "category": "SARMs Stacks",
+      "format": "Liquid · 30mL",
+      "strength": "mg per mL",
+      "components": [
+        "GW-501516 30mg",
+        "SR-9009 20mg"
+      ],
+      "reference_price": 100,
+      "price_note": "",
+      "status": "Draft — details to be edited"
+    },
+    {
+      "name": "ROCK HARD",
+      "category": "SARMs Stacks",
+      "format": "Liquid · 30mL",
+      "strength": "mg per mL",
+      "components": [
+        "S-4 50mg",
+        "GW-501516 30mg",
+        "RAD-140 20mg"
+      ],
+      "reference_price": 120,
+      "price_note": "",
+      "status": "Draft — details to be edited"
+    },
+    {
+      "name": "MASS PLUS",
+      "category": "SARMs Stacks",
+      "format": "Liquid · 30mL",
+      "strength": "mg per mL",
+      "components": [
+        "LGD-4033 15mg",
+        "RAD-140 20mg",
+        "YK-11 12mg"
+      ],
+      "reference_price": 120,
+      "price_note": "",
+      "status": "Draft — details to be edited"
+    },
+    {
+      "name": "CHISELED",
+      "category": "SARMs Stacks",
+      "format": "Liquid · 30mL",
+      "strength": "mg per mL",
+      "components": [
+        "RAD-140 20mg",
+        "MK-2866 25mg",
+        "SR-9009 120mg"
+      ],
+      "reference_price": 120,
+      "price_note": "",
+      "status": "Draft — details to be edited"
+    },
+    {
+      "name": "SHRED",
+      "category": "SARMs Stacks",
+      "format": "Liquid · 30mL",
+      "strength": "mg per mL",
+      "components": [
+        "MK-2866 25mg",
+        "S-4 50mg",
+        "SR-9009 20mg"
+      ],
+      "reference_price": 120,
+      "price_note": "",
+      "status": "Draft — details to be edited"
+    },
+    {
+      "name": "MONSTER MASS",
+      "category": "SARMs Stacks",
+      "format": "Liquid · 30mL",
+      "strength": "mg per mL",
+      "components": [
+        "LGD-4033 15mg",
+        "MK-677 26mg",
+        "YK-11 12mg",
+        "MK-2866 30mg",
+        "Laxogenin 100mg"
+      ],
+      "reference_price": 135,
+      "price_note": "",
+      "status": "Draft — details to be edited"
+    },
+    {
+      "name": "CUTS",
+      "category": "SARMs Stacks",
+      "format": "Liquid · 30mL",
+      "strength": "mg per mL",
+      "components": [
+        "MK-2866 25mg",
+        "GW-501516 30mg",
+        "SR-9009 20mg",
+        "Arimistane 50mg"
+      ],
+      "reference_price": 135,
+      "price_note": "",
+      "status": "Draft — details to be edited"
+    },
+    {
+      "name": "SUPER MASS",
+      "category": "SARMs Stacks",
+      "format": "Liquid · 30mL",
+      "strength": "mg per mL",
+      "components": [
+        "MK-2866 25mg",
+        "GW-501516 20mg",
+        "MK-677 16mg",
+        "LGD-4033 10mg",
+        "RAD-140 8mg"
+      ],
+      "reference_price": 135,
+      "price_note": "",
+      "status": "Draft — details to be edited"
+    },
+    {
+      "name": "AOD-9604",
+      "category": "Nasals",
+      "format": "Nasal · 30mL",
+      "strength": "0.5mg",
+      "components": [],
+      "reference_price": 55,
+      "price_note": "",
+      "status": "Draft — details to be edited"
+    },
+    {
+      "name": "BPC/TB",
+      "category": "Nasals",
+      "format": "Nasal · 30mL",
+      "strength": "0.5mg each",
+      "components": [],
+      "reference_price": 65,
+      "price_note": "",
+      "status": "Draft — details to be edited"
+    },
+    {
+      "name": "TB-500",
+      "category": "Nasals",
+      "format": "Nasal · 30mL",
+      "strength": "0.5mg",
+      "components": [],
+      "reference_price": 40,
+      "price_note": "",
+      "status": "Draft — details to be edited"
+    },
+    {
+      "name": "BPC-157",
+      "category": "Nasals",
+      "format": "Nasal · 30mL",
+      "strength": "0.5mg",
+      "components": [],
+      "reference_price": 40,
+      "price_note": "",
+      "status": "Draft — details to be edited"
+    },
+    {
+      "name": "Ipamorelin",
+      "category": "Nasals",
+      "format": "Nasal · 30mL",
+      "strength": "0.5mg",
+      "components": [],
+      "reference_price": 40,
+      "price_note": "",
+      "status": "Draft — details to be edited"
+    },
+    {
+      "name": "CJC-1295 without DAC",
+      "category": "Nasals",
+      "format": "Nasal · 30mL",
+      "strength": "0.5mg",
+      "components": [],
+      "reference_price": 45,
+      "price_note": "",
+      "status": "Draft — details to be edited"
+    },
+    {
+      "name": "CJC-1295 / Ipamorelin",
+      "category": "Nasals",
+      "format": "Nasal · 30mL",
+      "strength": "0.5mg each",
+      "components": [],
+      "reference_price": 45,
+      "price_note": "",
+      "status": "Draft — details to be edited"
+    },
+    {
+      "name": "Semaglutide",
+      "category": "Nasals",
+      "format": "Nasal · 30mL",
+      "strength": "0.5mg",
+      "components": [],
+      "reference_price": 100,
+      "price_note": "",
+      "status": "Draft — details to be edited"
+    },
+    {
+      "name": "IGF-1 DES",
+      "category": "Nasals",
+      "format": "Nasal · 30mL",
+      "strength": "0.1mg",
+      "components": [],
+      "reference_price": 40,
+      "price_note": "",
+      "status": "Draft — details to be edited"
+    },
+    {
+      "name": "FRAG-176191",
+      "category": "Nasals",
+      "format": "Nasal · 30mL",
+      "strength": "0.5mg",
+      "components": [],
+      "reference_price": 45,
+      "price_note": "",
+      "status": "Draft — details to be edited"
+    },
+    {
+      "name": "MT-2",
+      "category": "Nasals",
+      "format": "Nasal · 30mL",
+      "strength": "1mg",
+      "components": [],
+      "reference_price": 40,
+      "price_note": "",
+      "status": "Draft — details to be edited"
+    },
+    {
+      "name": "PT-141",
+      "category": "Nasals",
+      "format": "Nasal · 30mL",
+      "strength": "1mg",
+      "components": [],
+      "reference_price": 40,
+      "price_note": "",
+      "status": "Draft — details to be edited"
+    },
+    {
+      "name": "GHK-Cu",
+      "category": "Nasals",
+      "format": "Nasal · 30mL",
+      "strength": "1mg",
+      "components": [],
+      "reference_price": 30,
+      "price_note": "",
+      "status": "Draft — details to be edited"
+    },
+    {
+      "name": "BPC/TB",
+      "category": "Topicals",
+      "format": "Topical · 100mL",
+      "strength": "15mg each",
+      "components": [],
+      "reference_price": 45,
+      "price_note": "",
+      "status": "Draft — details to be edited"
+    },
+    {
+      "name": "GHK/BPC/TB",
+      "category": "Topicals",
+      "format": "Topical · 100mL",
+      "strength": "15mg each",
+      "components": [],
+      "reference_price": 60,
+      "price_note": "",
+      "status": "Draft — details to be edited"
+    },
+    {
+      "name": "SR-9009",
+      "category": "Topicals",
+      "format": "Topical · 100mL",
+      "strength": "1000mg",
+      "components": [],
+      "reference_price": 40,
+      "price_note": "",
+      "status": "Draft — details to be edited"
+    },
+    {
+      "name": "GHK/BPC",
+      "category": "Topicals",
+      "format": "Topical · 100mL",
+      "strength": "15mg each",
+      "components": [],
+      "reference_price": 45,
+      "price_note": "",
+      "status": "Draft — details to be edited"
+    },
+    {
+      "name": "GHK-Cu",
+      "category": "Topicals",
+      "format": "Topical · 100mL",
+      "strength": "30mg",
+      "components": [],
+      "reference_price": 40,
+      "price_note": "",
+      "status": "Draft — details to be edited"
+    },
+    {
+      "name": "Aminotade",
+      "category": "Single SARMs",
+      "format": "Capsules · details pending",
+      "strength": "To be confirmed",
+      "components": [],
+      "reference_price": 70,
+      "price_note": "",
+      "status": "Draft — details to be edited"
+    },
+    {
+      "name": "Enclomophine",
+      "category": "Single SARMs",
+      "format": "Capsules · details pending",
+      "strength": "To be confirmed",
+      "components": [],
+      "reference_price": 70,
+      "price_note": "",
+      "status": "Draft — details to be edited"
+    }
+  ],
+  "sarmsEditorial": [
+    {
+      "heading": "Growth hormone secretagogue",
+      "overview": "Ibutamoren (MK-677) is a ghrelin-receptor agonist studied for its effects on growth hormone and IGF-1 signaling, sleep, appetite, and body composition. It is not a SARM.",
+      "evidence": "Human studies have observed changes in GH/IGF-1, but effects on meaningful long-term outcomes remain uncertain. Glucose regulation, fluid retention, and other safety concerns require attention."
+    },
+    {
+      "heading": "Androgen receptor research",
+      "overview": "Testolone (RAD-140) is an investigational selective androgen receptor modulator (SARM) researched for tissue-selective androgen receptor activity. Interest often centers on lean-mass and strength-related hypotheses.",
+      "evidence": "Clinical evidence for bodybuilding outcomes is insufficient; liver injury and other adverse events have been reported with products marketed as SARMs."
+    },
+    {
+      "heading": "Investigational androgen receptor modulator",
+      "overview": "RAD-150 is marketed as a modified RAD-140-related compound. Claims about extended activity and muscle-related effects are largely promotional rather than supported by robust human trials.",
+      "evidence": "Published human pharmacology, quality, and safety data are very limited. Do not assume RAD-140 findings apply directly."
+    },
+    {
+      "heading": "PPAR-delta research",
+      "overview": "Cardarine (GW-501516) is a PPAR-delta agonist, not a SARM. It is studied for metabolic signaling and is commonly discussed in connection with endurance and fat-metabolism research.",
+      "evidence": "Development was discontinued amid serious animal toxicology concerns, including cancers; human safety and efficacy for performance uses are not established."
+    },
+    {
+      "heading": "Circadian and metabolic signaling",
+      "overview": "SR-9011 is an experimental REV-ERB receptor agonist used in preclinical studies of circadian rhythm, metabolic regulation, and inflammatory pathways. It is not a SARM.",
+      "evidence": "Evidence is predominantly laboratory and animal research; there is no established safe or effective human use."
+    },
+    {
+      "heading": "Selective androgen receptor research",
+      "overview": "Ostarine (enobosarm/MK-2866) is an investigational SARM studied in clinical research for lean body mass and muscle-related outcomes in selected populations.",
+      "evidence": "Trial results do not establish safety or effectiveness for recreational muscle building; SARMs are not approved dietary supplements."
+    },
+    {
+      "heading": "REV-ERB research",
+      "overview": "SR-9009 is an experimental REV-ERB-targeting compound investigated in preclinical work on circadian and metabolic pathways. It is often marketed with endurance or fat-loss claims.",
+      "evidence": "Human clinical evidence is lacking; pharmacology and bioavailability limitations complicate extrapolation from animal findings."
+    },
+    {
+      "heading": "Androgen receptor research",
+      "overview": "AC-262536 is a nonsteroidal investigational androgen receptor modulator described in early-stage research. Online interest focuses on hypothetical muscle and body-composition effects.",
+      "evidence": "Human efficacy and long-term safety have not been established."
+    },
+    {
+      "heading": "Androgen receptor and reproductive research",
+      "overview": "S23 is an experimental androgen receptor ligand examined in preclinical studies, including research involving male reproductive suppression.",
+      "evidence": "Human safety and effectiveness have not been established; hormonal and fertility risks are significant concerns."
+    },
+    {
+      "heading": "Androgen receptor research",
+      "overview": "Andarine (S-4) is an investigational SARM studied for tissue-selective androgen receptor activity in preclinical settings. It is often discussed in relation to body composition.",
+      "evidence": "Robust human trial evidence is lacking; visual disturbances and other adverse effects are reported in informal use."
+    },
+    {
+      "heading": "Lean-body-mass research",
+      "overview": "Ligandrol (LGD-4033) is an investigational SARM studied in small human trials for effects on lean body mass and hormone markers.",
+      "evidence": "Short-term trial findings do not establish long-term safety; hormone suppression and other risks warrant caution."
+    },
+    {
+      "heading": "Preclinical androgen receptor research",
+      "overview": "LGD-3303 is an experimental nonsteroidal androgen receptor modulator studied primarily in animal models for anabolic and bone-related activity.",
+      "evidence": "There is insufficient human clinical evidence to establish safety or efficacy."
+    },
+    {
+      "heading": "Experimental androgen receptor signaling",
+      "overview": "YK-11 is an investigational steroidal compound discussed for androgen receptor signaling and laboratory findings involving myostatin-related pathways.",
+      "evidence": "Evidence is mainly cell-based; claims about muscle growth in humans are unproven and safety data are sparse."
+    },
+    {
+      "heading": "Multi-compound research formulation",
+      "overview": "RAD-140 / YK-11 is a combination listing containing RAD-140 16mg, YK-11 8mg. These ingredients are individually discussed in research involving androgen receptor, growth-hormone, or metabolic signaling pathways, depending on the compound. The stack name is a product identifier, not evidence of a specific outcome.",
+      "evidence": "The combined formula has not been validated in controlled human trials. Interactions, combined hormonal effects, and long-term safety are unknown; claims about muscle gain, fat loss, or endurance are not established."
+    },
+    {
+      "heading": "Multi-compound research formulation",
+      "overview": "GW-501516 / MK-2866 is a combination listing containing GW-501516 30mg, MK-2866 25mg. These ingredients are individually discussed in research involving androgen receptor, growth-hormone, or metabolic signaling pathways, depending on the compound. The stack name is a product identifier, not evidence of a specific outcome.",
+      "evidence": "The combined formula has not been validated in controlled human trials. Interactions, combined hormonal effects, and long-term safety are unknown; claims about muscle gain, fat loss, or endurance are not established."
+    },
+    {
+      "heading": "Multi-compound research formulation",
+      "overview": "POWER is a combination listing containing LGD-4033 15mg, MK-677 25mg, RAD-140 20mg. These ingredients are individually discussed in research involving androgen receptor, growth-hormone, or metabolic signaling pathways, depending on the compound. The stack name is a product identifier, not evidence of a specific outcome.",
+      "evidence": "The combined formula has not been validated in controlled human trials. Interactions, combined hormonal effects, and long-term safety are unknown; claims about muscle gain, fat loss, or endurance are not established."
+    },
+    {
+      "heading": "Multi-compound research formulation",
+      "overview": "MASS is a combination listing containing LGD-4033 15mg, MK-677 25mg, YK-11 12mg. These ingredients are individually discussed in research involving androgen receptor, growth-hormone, or metabolic signaling pathways, depending on the compound. The stack name is a product identifier, not evidence of a specific outcome.",
+      "evidence": "The combined formula has not been validated in controlled human trials. Interactions, combined hormonal effects, and long-term safety are unknown; claims about muscle gain, fat loss, or endurance are not established."
+    },
+    {
+      "heading": "Multi-compound research formulation",
+      "overview": "LEAN is a combination listing containing GW-501516 30mg, SR-9009 20mg. These ingredients are individually discussed in research involving androgen receptor, growth-hormone, or metabolic signaling pathways, depending on the compound. The stack name is a product identifier, not evidence of a specific outcome.",
+      "evidence": "The combined formula has not been validated in controlled human trials. Interactions, combined hormonal effects, and long-term safety are unknown; claims about muscle gain, fat loss, or endurance are not established."
+    },
+    {
+      "heading": "Multi-compound research formulation",
+      "overview": "ROCK HARD is a combination listing containing S-4 50mg, GW-501516 30mg, RAD-140 20mg. These ingredients are individually discussed in research involving androgen receptor, growth-hormone, or metabolic signaling pathways, depending on the compound. The stack name is a product identifier, not evidence of a specific outcome.",
+      "evidence": "The combined formula has not been validated in controlled human trials. Interactions, combined hormonal effects, and long-term safety are unknown; claims about muscle gain, fat loss, or endurance are not established."
+    },
+    {
+      "heading": "Multi-compound research formulation",
+      "overview": "MASS PLUS is a combination listing containing LGD-4033 15mg, RAD-140 20mg, YK-11 12mg. These ingredients are individually discussed in research involving androgen receptor, growth-hormone, or metabolic signaling pathways, depending on the compound. The stack name is a product identifier, not evidence of a specific outcome.",
+      "evidence": "The combined formula has not been validated in controlled human trials. Interactions, combined hormonal effects, and long-term safety are unknown; claims about muscle gain, fat loss, or endurance are not established."
+    },
+    {
+      "heading": "Multi-compound research formulation",
+      "overview": "CHISELED is a combination listing containing RAD-140 20mg, MK-2866 25mg, SR-9009 120mg. These ingredients are individually discussed in research involving androgen receptor, growth-hormone, or metabolic signaling pathways, depending on the compound. The stack name is a product identifier, not evidence of a specific outcome.",
+      "evidence": "The combined formula has not been validated in controlled human trials. Interactions, combined hormonal effects, and long-term safety are unknown; claims about muscle gain, fat loss, or endurance are not established."
+    },
+    {
+      "heading": "Multi-compound research formulation",
+      "overview": "SHRED is a combination listing containing MK-2866 25mg, S-4 50mg, SR-9009 20mg. These ingredients are individually discussed in research involving androgen receptor, growth-hormone, or metabolic signaling pathways, depending on the compound. The stack name is a product identifier, not evidence of a specific outcome.",
+      "evidence": "The combined formula has not been validated in controlled human trials. Interactions, combined hormonal effects, and long-term safety are unknown; claims about muscle gain, fat loss, or endurance are not established."
+    },
+    {
+      "heading": "Multi-compound research formulation",
+      "overview": "MONSTER MASS is a combination listing containing LGD-4033 15mg, MK-677 26mg, YK-11 12mg, MK-2866 30mg, Laxogenin 100mg. These ingredients are individually discussed in research involving androgen receptor, growth-hormone, or metabolic signaling pathways, depending on the compound. The stack name is a product identifier, not evidence of a specific outcome.",
+      "evidence": "The combined formula has not been validated in controlled human trials. Interactions, combined hormonal effects, and long-term safety are unknown; claims about muscle gain, fat loss, or endurance are not established."
+    },
+    {
+      "heading": "Multi-compound research formulation",
+      "overview": "CUTS is a combination listing containing MK-2866 25mg, GW-501516 30mg, SR-9009 20mg, Arimistane 50mg. These ingredients are individually discussed in research involving androgen receptor, growth-hormone, or metabolic signaling pathways, depending on the compound. The stack name is a product identifier, not evidence of a specific outcome.",
+      "evidence": "The combined formula has not been validated in controlled human trials. Interactions, combined hormonal effects, and long-term safety are unknown; claims about muscle gain, fat loss, or endurance are not established."
+    },
+    {
+      "heading": "Multi-compound research formulation",
+      "overview": "SUPER MASS is a combination listing containing MK-2866 25mg, GW-501516 20mg, MK-677 16mg, LGD-4033 10mg, RAD-140 8mg. These ingredients are individually discussed in research involving androgen receptor, growth-hormone, or metabolic signaling pathways, depending on the compound. The stack name is a product identifier, not evidence of a specific outcome.",
+      "evidence": "The combined formula has not been validated in controlled human trials. Interactions, combined hormonal effects, and long-term safety are unknown; claims about muscle gain, fat loss, or endurance are not established."
+    },
+    {
+      "heading": "Metabolic peptide research",
+      "overview": "AOD-9604 is a modified fragment of human growth hormone investigated for possible effects on fat metabolism and body-weight regulation.",
+      "evidence": "Clinical findings have not established reliable weight-loss benefit or long-term safety for unapproved formulations. Nasal delivery, absorption, and dose equivalence have not been clinically established for this listing."
+    },
+    {
+      "heading": "Combination peptide research",
+      "overview": "This formulation combines BPC-157 and a TB-500-related peptide. Research interest centers on experimental tissue-response and repair-signaling pathways.",
+      "evidence": "Evidence for the specific combination and delivery format is limited or absent; individual preclinical findings do not establish human effectiveness or safety. Nasal delivery, absorption, and dose equivalence have not been clinically established for this listing."
+    },
+    {
+      "heading": "Thymosin beta-4-related research",
+      "overview": "TB-500 is a product name commonly used for a thymosin beta-4-related peptide. Research interest concerns cell migration, wound-repair signaling, and tissue responses.",
+      "evidence": "Commercial TB-500 products may not be identical to compounds used in published studies; human efficacy and safety are not established. Nasal delivery, absorption, and dose equivalence have not been clinically established for this listing."
+    },
+    {
+      "heading": "Tissue-repair signaling research",
+      "overview": "BPC-157 is an experimental peptide studied mainly in animal models for gastrointestinal and soft-tissue injury responses.",
+      "evidence": "Human evidence is very limited; claims about healing, recovery, or injury treatment are not clinically established. Nasal delivery, absorption, and dose equivalence have not been clinically established for this listing."
+    },
+    {
+      "heading": "Growth hormone signaling research",
+      "overview": "Ipamorelin is a growth hormone secretagogue receptor agonist studied for stimulation of growth hormone release.",
+      "evidence": "Research on hormonal responses does not demonstrate long-term health, muscle, or anti-aging benefits; clinical safety data are limited. Nasal delivery, absorption, and dose equivalence have not been clinically established for this listing."
+    },
+    {
+      "heading": "GHRH analog research",
+      "overview": "This product name generally refers to a short-acting growth hormone-releasing hormone analog, often called modified GRF(1-29). It is discussed for GH-pulse signaling.",
+      "evidence": "It should not be conflated with long-acting CJC-1295 with DAC; product identity and clinical evidence need independent verification. Nasal delivery, absorption, and dose equivalence have not been clinically established for this listing."
+    },
+    {
+      "heading": "Combination peptide research",
+      "overview": "This nasal combination pairs a short-acting GHRH analog with ipamorelin, two investigational agents discussed in growth-hormone signaling research.",
+      "evidence": "Evidence for the specific combination and delivery format is limited or absent; individual preclinical findings do not establish human effectiveness or safety. Nasal delivery, absorption, and dose equivalence have not been clinically established for this listing."
+    },
+    {
+      "heading": "GLP-1 receptor research",
+      "overview": "Semaglutide is a GLP-1 receptor agonist with substantial clinical evidence in certain approved prescription formulations for type 2 diabetes and chronic weight management.",
+      "evidence": "Evidence for approved injectable or oral formulations does not establish the effectiveness, absorption, or safety of a compounded or investigational nasal spray. Nasal delivery, absorption, and dose equivalence have not been clinically established for this listing."
+    },
+    {
+      "heading": "IGF signaling research",
+      "overview": "IGF-1 DES is a shortened IGF-1 analog studied in laboratory contexts for receptor activity and cell-growth signaling.",
+      "evidence": "Human clinical evidence for this product form is lacking; IGF-related compounds can have important metabolic and growth-related risks. Nasal delivery, absorption, and dose equivalence have not been clinically established for this listing."
+    },
+    {
+      "heading": "Growth hormone fragment research",
+      "overview": "This listing refers to a growth-hormone fragment often discussed in relation to lipid metabolism and body composition. Exact identity and nomenclature should be confirmed before publication.",
+      "evidence": "Human efficacy, formulation quality, and safety are not established. Nasal delivery, absorption, and dose equivalence have not been clinically established for this listing."
+    },
+    {
+      "heading": "Melanocortin receptor research",
+      "overview": "Melanotan II is an investigational melanocortin receptor agonist associated with pigmentation and other melanocortin-related effects.",
+      "evidence": "It is not an approved tanning treatment; safety concerns include pigment changes and other adverse reactions. Nasal delivery, absorption, and dose equivalence have not been clinically established for this listing."
+    },
+    {
+      "heading": "Melanocortin signaling research",
+      "overview": "Bremelanotide (PT-141) is a melanocortin receptor agonist investigated for sexual-response pathways. A specific prescription injectable formulation has an approved indication in the United States.",
+      "evidence": "Approval and evidence for the prescription injection do not extend to an unapproved nasal product or other formulations. Nasal delivery, absorption, and dose equivalence have not been clinically established for this listing."
+    },
+    {
+      "heading": "Copper peptide and skin research",
+      "overview": "GHK-Cu is a copper-binding tripeptide studied for skin biology, extracellular matrix signaling, and tissue-repair processes, especially in topical and laboratory contexts.",
+      "evidence": "Evidence varies by formulation and outcome; claims for nasal delivery or systemic benefits are not established. Nasal delivery, absorption, and dose equivalence have not been clinically established for this listing."
+    },
+    {
+      "heading": "Combination peptide research",
+      "overview": "This formulation combines BPC-157 and a TB-500-related peptide. Research interest centers on experimental tissue-response and repair-signaling pathways.",
+      "evidence": "Evidence for the specific combination and delivery format is limited or absent; individual preclinical findings do not establish human effectiveness or safety. Results depend on the exact topical formulation; this listing has not been clinically validated."
+    },
+    {
+      "heading": "Combination peptide research",
+      "overview": "This topical formulation combines GHK-Cu, BPC-157, and a TB-500-related peptide, compounds investigated in distinct laboratory contexts involving skin and tissue-response signaling.",
+      "evidence": "Evidence for the specific combination and delivery format is limited or absent; individual preclinical findings do not establish human effectiveness or safety. Results depend on the exact topical formulation; this listing has not been clinically validated."
+    },
+    {
+      "heading": "Topical REV-ERB research",
+      "overview": "This topical listing contains SR-9009, an experimental compound associated with REV-ERB and circadian-metabolic research.",
+      "evidence": "There is no established clinical evidence for topical absorption, efficacy, or safety."
+    },
+    {
+      "heading": "Combination peptide research",
+      "overview": "This topical combination pairs GHK-Cu with BPC-157 for research interest in skin biology and tissue-response pathways.",
+      "evidence": "Evidence for the specific combination and delivery format is limited or absent; individual preclinical findings do not establish human effectiveness or safety. Results depend on the exact topical formulation; this listing has not been clinically validated."
+    },
+    {
+      "heading": "Copper peptide and skin research",
+      "overview": "GHK-Cu is a copper-binding tripeptide studied for skin biology, extracellular matrix signaling, and tissue-repair processes, especially in topical and laboratory contexts.",
+      "evidence": "Evidence varies by formulation and outcome; claims for nasal delivery or systemic benefits are not established. Results depend on the exact topical formulation; this listing has not been clinically validated."
+    },
+    {
+      "heading": "PDE5 inhibition and vascular signaling research",
+      "overview": "Aminotade is a capsule listing associated with research into phosphodiesterase type 5 (PDE5) inhibition, nitric oxide–cGMP signaling, and smooth-muscle relaxation. These pathways are investigated for their roles in vascular function and blood-flow regulation.",
+      "evidence": "PDE5 inhibitors have been studied clinically for certain vascular and erectile-function conditions, but findings from approved medicines cannot automatically be applied to this specific product or formulation. The exact active ingredient, strength, and product specifications should be verified and disclosed before publication."
+    },
+    {
+      "heading": "SERM research — identity to confirm",
+      "overview": "This draft appears to refer to enclomiphene, a selective estrogen receptor modulator (SERM) investigated for effects on pituitary gonadotropin signaling and testosterone in certain male populations.",
+      "evidence": "Confirm the exact product spelling and identity before publication. It is not a SARM; clinical benefits and risks depend on context and formulation."
+    }
+  ],
+  "home": {
+    "mission": "Apex Research is dedicated to providing clear information and access to research peptides for scientific and educational purposes. Our mission is to prioritize transparency, responsible research, and quality-focused U.S. laboratory relationships.",
+    "manufacture": "Peptides are commonly produced through chemical synthesis, followed by purification and analytical testing to evaluate identity and purity. Specific methods, testing practices, and regulatory requirements depend on the compound and manufacturing facility.",
+    "partnership": "Apex Research works with a U.S.-based laboratory partner. We believe customers should have clear information about where research compounds originate and what quality documentation is available."
+  },
+  "faq": "Apex Research materials are presented for educational and laboratory research purposes only. They are not intended for human consumption. Checkout is not enabled in this preview.",
+  "contact": "Telegram: @apex_nutrition_research"
+}

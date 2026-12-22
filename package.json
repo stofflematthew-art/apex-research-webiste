@@ -1,0 +1,13 @@
+{
+  "name": "apex-research-private-preview",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "start": "node admin-server.mjs",
+    "check": "node --check admin-server.mjs && node --check admin/app.js"
+  }
+}
