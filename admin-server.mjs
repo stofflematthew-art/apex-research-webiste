@@ -10,7 +10,7 @@ const configuredUrl=process.env.RENDER_EXTERNAL_URL;
 if(!configuredUrl)throw Error('RENDER_EXTERNAL_URL must be set by the hosting provider.');
 const external=new URL(configuredUrl);
 if(external.protocol!=='https:'||external.username||external.password||external.pathname!=='/'||external.search||external.hash)throw Error('Expected an HTTPS service URL.');
-const origin=external.origin,allowedHost=external.host;
+const approvedOrigins=new Map([[external.host,external.origin],['apexresearchusa.net','https://apexresearchusa.net'],['www.apexresearchusa.net','https://www.apexresearchusa.net']]);
 const dataDir=process.env.APEX_DATA_DIR;
 if(!dataDir||!path.isAbsolute(dataDir)||!fs.existsSync(dataDir)||!fs.statSync(dataDir).isDirectory())throw Error('Attach the persistent storage disk and set APEX_DATA_DIR before deployment.');
 fs.accessSync(dataDir,fs.constants.R_OK|fs.constants.W_OK);
@@ -58,9 +58,10 @@ function adminHeaders(res){res.setHeader('Content-Security-Policy',"default-src 
 async function body(req){if(!String(req.headers['content-type']||'').startsWith('application/json'))throw Error('JSON required');let size=0,buf=[];for await(const chunk of req){size+=chunk.length;if(size>2*1024*1024)throw Error('Request too large');buf.push(chunk);}return JSON.parse(Buffer.concat(buf).toString('utf8'));}
 const viewState=()=>({draft:state.draft,revision:state.revision,publishedAt:state.publishedAt,dirty:!unchanged(state.draft,state.published),history:state.history.map(({id,at})=>({id,at}))});
 const server=http.createServer(async(req,res)=>{secured(res);try{
- const url=new URL(req.url,origin),p=url.pathname,m=req.method;
+ const url=new URL(req.url,external.origin),p=url.pathname,m=req.method;
  if(m==='GET'&&p==='/healthz')return json(res,200,{ok:true});
- if(req.headers.host!==allowedHost)return json(res,403,{error:'Use the assigned HTTPS staging address.'});
+ const origin=approvedOrigins.get(String(req.headers.host||'').toLowerCase());
+ if(!origin)return json(res,403,{error:'Use the assigned HTTPS staging address or apexresearchusa.net.'});
  if(m==='GET'&&['/admin','/admin/','/admin/app.js','/admin/style.css','/admin/logo.png'].includes(p)){adminHeaders(res);const f=({'/admin':'admin-dashboard.html','/admin/':'admin-dashboard.html','/admin/app.js':'app.js','/admin/style.css':'style.css','/admin/logo.png':'logo.png'})[p];return send(res,200,({'admin-dashboard.html':'text/html; charset=utf-8','app.js':'text/javascript; charset=utf-8','style.css':'text/css; charset=utf-8','logo.png':'image/png'})[f],fs.readFileSync(path.join(admin,f)));}
  if(m==='GET'&&p==='/'){if(!session(req)){res.writeHead(302,{Location:'/admin'});return res.end();}previewHeaders(res);return send(res,200,'text/html; charset=utf-8',render(state.published));}
  if(m==='POST'&&p==='/api/order-request')return json(res,503,{error:'Order requests are disabled in this private staging preview.'});
