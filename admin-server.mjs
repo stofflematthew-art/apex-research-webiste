@@ -4,7 +4,7 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {randomBytes, createHash, scryptSync, timingSafeEqual} from 'node:crypto';
 const root=path.dirname(fileURLToPath(import.meta.url)), admin=root;
-// Private internet-accessible staging service. Never exposes the storefront anonymously.
+// Private owner preview plus independent, explicitly enabled educational public page.
 const port=Number(process.env.PORT||10000),host='0.0.0.0';
 const configuredUrl=process.env.RENDER_EXTERNAL_URL;
 if(!configuredUrl)throw Error('RENDER_EXTERNAL_URL must be set by the hosting provider.');
@@ -18,6 +18,13 @@ const readJson=p=>JSON.parse(fs.readFileSync(p,'utf8'));
 function atomic(p,obj){const tmp=p+'.tmp';fs.writeFileSync(tmp,JSON.stringify(obj),{mode:0o600});fs.renameSync(tmp,p);}
 const statePath=path.join(dataDir,'content.json'), credentialPath=path.join(dataDir,'credentials.json');
 const source=fs.readFileSync(path.join(root,'index.html'),'utf8');
+const education=fs.readFileSync(path.join(root,'public-education.html'),'utf8');
+// Only the exact embedded education script and stylesheet may execute. The public
+// document is independent of the private catalog and owner-editable draft.
+const hashInline=tag=>{const blocks=[...education.matchAll(new RegExp('<'+tag+'>([\\s\\S]*?)</'+tag+'>','g'))];if(blocks.length!==1)throw Error('Expected one educational '+tag+' block.');return "'sha256-"+createHash('sha256').update(blocks[0][1]).digest('base64')+"'"};
+const educationCsp="default-src 'none'; script-src "+hashInline('script')+"; style-src "+hashInline('style')+"; img-src data:; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'none'; connect-src 'none'";
+function educationResponse(res){res.setHeader('Content-Security-Policy',educationCsp);return send(res,200,'text/html; charset=utf-8',education);}
+
 const base=readJson(path.join(admin,'base.json'));
 const originalPrices=readJson(path.join(root,'prices.json'));
 let state=fs.existsSync(statePath)?readJson(statePath):{draft:structuredClone(base),published:structuredClone(base),revision:0,publishedAt:null,history:[]};
@@ -56,15 +63,15 @@ function secured(res){res.setHeader('Cache-Control','no-store');res.setHeader('X
 function previewHeaders(res){res.setHeader('Content-Security-Policy',"default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'");}
 function adminHeaders(res){res.setHeader('Content-Security-Policy',"default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'");}
 async function body(req){if(!String(req.headers['content-type']||'').startsWith('application/json'))throw Error('JSON required');let size=0,buf=[];for await(const chunk of req){size+=chunk.length;if(size>2*1024*1024)throw Error('Request too large');buf.push(chunk);}return JSON.parse(Buffer.concat(buf).toString('utf8'));}
-const viewState=()=>({draft:state.draft,revision:state.revision,publishedAt:state.publishedAt,dirty:!unchanged(state.draft,state.published),history:state.history.map(({id,at})=>({id,at}))});
+const viewState=()=>({draft:state.draft,revision:state.revision,publishedAt:state.publishedAt,dirty:!unchanged(state.draft,state.published),history:state.history.map(({id,at})=>({id,at})),publicEducationEnabled:state.publicEducationEnabled===true});
 const server=http.createServer(async(req,res)=>{secured(res);try{
  const url=new URL(req.url,external.origin),p=url.pathname,m=req.method;
  if(m==='GET'&&p==='/healthz')return json(res,200,{ok:true});
  const origin=approvedOrigins.get(String(req.headers.host||'').toLowerCase());
  if(!origin)return json(res,403,{error:'Use the assigned HTTPS staging address or apexresearchusa.net.'});
  if(m==='GET'&&['/admin','/admin/','/admin/app.js','/admin/style.css','/admin/logo.png'].includes(p)){adminHeaders(res);const f=({'/admin':'admin-dashboard.html','/admin/':'admin-dashboard.html','/admin/app.js':'app.js','/admin/style.css':'style.css','/admin/logo.png':'logo.png'})[p];return send(res,200,({'admin-dashboard.html':'text/html; charset=utf-8','app.js':'text/javascript; charset=utf-8','style.css':'text/css; charset=utf-8','logo.png':'image/png'})[f],fs.readFileSync(path.join(admin,f)));}
- if(m==='GET'&&p==='/'){if(!session(req)){res.writeHead(302,{Location:'/admin'});return res.end();}previewHeaders(res);return send(res,200,'text/html; charset=utf-8',render(state.published));}
- if(m==='POST'&&p==='/api/order-request')return json(res,503,{error:'Order requests are disabled in this private staging preview.'});
+ if(m==='GET'&&p==='/'){if(state.publicEducationEnabled===true&&['https://apexresearchusa.net','https://www.apexresearchusa.net'].includes(origin))return educationResponse(res);if(!session(req)){res.writeHead(302,{Location:'/admin'});return res.end();}previewHeaders(res);return send(res,200,'text/html; charset=utf-8',render(state.published));}
+ if(m==='POST'&&p==='/api/order-request')return json(res,503,{error:'Order requests and payments are disabled.'});
  if(p==='/admin/api/status'&&m==='GET'){const s=session(req);return json(res,200,{setup:false,authenticated:!!s,csrf:s?.csrf});}
  if(p==='/admin/api/login'&&m==='POST'){
    if(req.headers.origin!==origin)return json(res,403,{error:'Invalid origin'});
@@ -75,9 +82,18 @@ const server=http.createServer(async(req,res)=>{secured(res);try{
    if(!equal(passwordHash(password,credential.salt).toString('hex'),credential.hash))return json(res,401,{error:'Incorrect password'});
    failures=[];const s=newSession(res);return json(res,200,{csrf:s.csrf});
  }
- if(p.startsWith('/admin/api/')||p==='/admin/preview'){const s=session(req);if(!s)return json(res,401,{error:'Sign in to continue.'});
+ if(p.startsWith('/admin/api/')||['/admin/preview','/admin/approved','/admin/public-preview'].includes(p)){const s=session(req);if(!s)return json(res,401,{error:'Sign in to continue.'});
   if(m==='POST'&&(req.headers.origin!==origin||!equal(String(req.headers['x-csrf-token']||''),s.csrf)))return json(res,403,{error:'Invalid request token'});
+  if(p==='/admin/public-preview'&&m==='GET')return educationResponse(res);
+  if(p==='/admin/approved'&&m==='GET'){previewHeaders(res);return send(res,200,'text/html; charset=utf-8',render(state.published));}
   if(p==='/admin/preview'&&m==='GET'){previewHeaders(res);return send(res,200,'text/html; charset=utf-8',render(state.draft));}
+  if(p==='/admin/api/public-access'&&m==='POST'){
+   const b=await body(req);
+   if(typeof b.enabled!=='boolean')return json(res,400,{error:'A boolean public access setting is required'});
+   if(b.revision!==state.revision)return json(res,409,{error:'Another window saved a change. Reload first.'});
+   persist({...state,publicEducationEnabled:b.enabled,revision:state.revision+1});
+   return json(res,200,viewState());
+  }
   if(p==='/admin/api/content'&&m==='GET')return json(res,200,viewState());
   if(p==='/admin/api/logout'&&m==='POST'){sessions.delete(s.key);res.setHeader('Set-Cookie',cookieName+'=; Secure; HttpOnly; SameSite=Strict; Path=/; Max-Age=0');return json(res,200,{ok:true});}
   if(p==='/admin/api/password'&&m==='POST'){const {current,password}=await body(req);if(typeof current!=='string'||current.length>256||!equal(passwordHash(current,credential.salt).toString('hex'),credential.hash))return json(res,400,{error:'Incorrect current password'});if(typeof password!=='string'||password.length<16||password.length>256)return json(res,400,{error:'Use at least 16 characters.'});const salt=nonce();credential={salt,hash:passwordHash(password,salt).toString('hex')};atomic(credentialPath,credential);sessions.clear();return json(res,200,{csrf:newSession(res).csrf});}
@@ -91,4 +107,4 @@ const server=http.createServer(async(req,res)=>{secured(res);try{
  }catch(e){if(!res.headersSent)json(res,400,{error:'Unable to complete request. Check the form and try again.'});else res.end();}
 });
 server.requestTimeout=15000;server.headersTimeout=10000;server.keepAliveTimeout=5000;
-server.listen(port,host,()=>console.log('Private Apex staging dashboard ready on port '+port));
+server.listen(port,host,()=>console.log('Apex owner dashboard and education service ready on port '+port));
