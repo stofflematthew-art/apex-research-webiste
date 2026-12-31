@@ -1,19 +1,25 @@
-# Apex Research — private owner dashboard and opt-in public educational website
+# Apex Research — educational inquiries update (private review first)
 
-This update preserves the original private site, dashboard, saved drafts, revision history and persistent disk. It adds a separate, curated, read-only educational page with the approved logo, lab imagery, color scheme and 21+ self-confirmation. No product catalog, prices, shopping cart, order forms, prescription or usage guidance, or payments are exposed on the public page. The laboratory imagery is illustrative; facility and product approval claims are not included.
+This update retains the original private preview, approved logo and artwork, private pricing and package information, existing owner dashboard, draft history and authentication. It removes the visible cart, quantity stepper, manual invoice form and order submission logic from the private preview. The existing server also rejects order requests. The separate public educational page remains independent of the private catalog.
 
-## Updating the existing service (do not create a second service)
-1. Extract the update ZIP using Windows **Extract All**. The five files should be at the top level.
-2. In your existing **private** GitHub repository, upload all five extracted files at the repository root and commit to main. Replace the four existing files; public-education.html is new. Do not upload a password, secret, ZIP file, or persistent data folder.
-3. In the existing Render service, manually deploy the latest commit. Keep all current settings and disk unchanged: Node, npm run check, npm start, /healthz, APEX_DATA_DIR=/var/data. The existing hashed owner password and saved data are retained. No new environment variables are required.
-4. After a successful deploy, open https://apexresearchusa.net/admin and sign in again. Click **Public website** in the left menu. Public access defaults to OFF. Choose **Preview educational website** to review the standalone education page.
-5. Before enabling public access, check desktop and mobile layout, age confirmation and all links; review public wording and applicable requirements. This is not a production security or legal compliance certification.
-6. When ready, select **Enable public educational access**, confirm, and open https://apexresearchusa.net in a fresh incognito window. Confirm it opens the educational page, not the private catalog. Verify https://apexresearchusa.net/admin still requires a password, and that order requests remain unavailable.
-7. The same control can turn public access OFF immediately without deleting the website, domain, or saved content. The approved private website is available through **Open approved preview** and the saved draft through **Preview saved draft**.
+## What's new
+- CONTACT in the original site's shared navigation, and Educational Inquiries on the individual research articles, lead to one general contact view.
+- The public educational page includes a CONTACT navigation link and an Educational Inquiries link in the research library. Its contact view uses the existing original colors and logo.
+- EMAIL US opens a visitor's configured email application with apex.nutrition2021@gmail.com and the fixed subject "Apex Research USA | Website Educational Inquiry". The email body is blank. No item selections, prices, quantities or order details are transferred, and nothing is sent automatically.
+- Corrected a pre-existing SARMs label-image index reference in the private preview so it uses the approved corresponding image.
 
-## Notes
-- The public page uses separately reviewed, fixed educational copy and links to NHGRI, PubMed, ClinicalTrials.gov and FDA. Existing owner catalog/draft edits do not change the public page. The website remains unindexed by search engines for this initial release.
-- The age screen is a self-attestation in browser session storage, not identity verification.
-- Only the custom domain serves the public page when enabled; the existing Render service address remains owner-only.
-- Keep the repository private and never share the owner password. Enable multifactor authentication for your GitHub and Render accounts and periodically review security and backup procedures.
-- Current hosted website is not an operational storefront; order requests, email checkout and payments remain disabled.
+## When ready to install (no need to install until you are ready)
+1. Keep the existing GitHub repository private and keep the current Render service. Do not create a new service.
+2. Extract this ZIP. There are three files: index.html, public-education.html and README.md.
+3. Open https://github.com/stofflematthew-art/apex-research-webiste. On its Code tab, click Add file, then Upload files. Drag the three extracted files into the page at the repository root, not the ZIP. Commit directly to main; this replaces only those three files. Do not upload credentials, secrets, or persistent data.
+4. Open https://dashboard.render.com and choose the existing apex-research-webiste service. Click Manual Deploy, then Deploy latest commit. Wait for Deploy succeeded. Leave the existing Node, persistent disk, environment variables and other service settings unchanged.
+5. Sign in at https://apexresearchusa.net/admin. Select Open approved preview and review the original design, pricing reference and research pages. Choose Contact to preview the general inquiries view.
+6. In the owner dashboard choose Public website, then Preview educational website. Test age confirmation, home navigation, research and contact links on desktop and mobile. Clicking Email Us should open a blank draft with the general subject; do not test by actually sending a message unless intended. A configured email app is required.
+7. Keep public access OFF while reviewing. When ready for the separate educational public page, review the wording and applicable requirements, then choose Enable public educational access in the owner dashboard. In a fresh private browser window verify that both custom-domain addresses display the educational page, not the private catalog; verify /admin and /admin/approved remain protected. The public access control can be turned OFF if required.
+8. If a new issue appears, pause the public page if enabled, and use your prior reviewed GitHub revision to roll back. Do not delete the persistent disk.
+
+## Testing and scope
+- Local JavaScript syntax checks, server authentication, protected content, draft editing / apply / backup, restart persistence, and opt-in public access passed.
+- Script-level simulated navigation checks passed for the contact and research views, private catalog and age confirmation. The approved embedded image payloads, catalog data arrays and original prices file were verified unchanged.
+- The available runtime had no working browser binary, so real desktop/mobile visuals and the external email-client handoff still require review on the hosted preview. This is not a complete security or legal compliance audit.
+- This update does not enable public access, expose the private priced catalog, create product-specific email requests, or alter hosting settings. No live deployment was performed.
